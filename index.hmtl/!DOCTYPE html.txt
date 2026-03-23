@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Your Vote, Your Voice</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f5f5f5; color:#111; }
+    header { background:#0073e6; color:white; padding:30px; text-align:center; }
+    nav { text-align:center; margin:20px 0; }
+    nav a { margin:0 15px; text-decoration:none; color:#0073e6; font-weight:bold; }
+    section { padding:40px; text-align:center; }
+    button { background:#0073e6; color:white; padding:15px 25px; border:none; border-radius:5px; cursor:pointer; margin-top:20px; }
+    button:hover { background:#005bb5; }
+    h2 { color:#0073e6; margin-bottom:15px; }
+    ul { text-align:left; display:inline-block; margin-top:0; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Your Vote, Your Voice</h1>
+  <p>Make your voice count. Register to vote today!</p>
+</header>
+
+<nav>
+  <a href="#why">Why Vote?</a>
+  <a href="#register">How to Register</a>
+  <a href="#youth">Youth Participation</a>
+  <a href="#action">Take Action</a>
+</nav>
+
+<section id="why">
+  <h2>Why Vote?</h2>
+  <ul>
+    <li>Voting shapes your future.</li>
+    <li>Youth participation strengthens democracy.</li>
+    <li>Every vote counts—your voice matters.</li>
+  </ul>
+</section>
+
+<section id="register">
+  <h2>How to Register</h2>
+  <p>Follow these simple steps to become a registered voter:</p>
+  <ol>
+    <li>Visit the official voter registration website.</li>
+    <li>Fill in your personal details accurately.</li>
+    <li>Submit required documents.</li>
+    <li>Receive your voter card and confirmation.</li>
+  </ol>
+</section>
+
+<section id="youth">
+  <h2>Youth Participation</h2>
+  <p>Young people have the power to shape the future. Encourage friends, join campaigns, and make sure your vote counts.</p>
+</section>
+
+<section id="action">
+  <h2>Take Action</h2>
+  <button onclick="window.open('https://www.iebc.or.ke','_blank')">Register Now</button>
+  <button onclick="alert('Share this website with your friends and family!')">Share with Friends</button>
+</section>
+
+</body>
+</html>
